@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Caroline ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      padding: 35px 30px;
+      border-radius: 25px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+      max-width: 420px;
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      color: #e63946;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    .heart {
+      font-size: 60px;
+      animation: heartbeat 1.4s infinite;
+      margin-bottom: 10px;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 14px 30px;
+      font-size: 17px;
+      border: none;
+      border-radius: 40px;
+      background: #e63946;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 5px 15px rgba(230,57,70,0.4);
+    }
+
+    button:hover {
+      background: #d62828;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="heart">❤️</div>
+    <h1>Caroline</h1>
+    <p>
+      No sé en qué momento te volviste tan importante para mí,<br>
+      pero lo que sí sé es que desde que llegaste,<br>
+      mi mundo es más bonito, más tranquilo y más feliz.
+      <br><br>
+      Contigo quiero todo:<br>
+      las risas, los días buenos, los difíciles<br>
+      y cada momento que la vida nos regale.
+    </p>
+    <h2>¿Quieres ser mi San Valentín? 💖</h2>
+    <button onclick="alert('Gracias por hacerme la persona más feliz del mundo ❤️ Te amo, Caroline')">
+      Sí, quiero 💕
+    </button>
+  </div>
+
+</body>
+</html>
